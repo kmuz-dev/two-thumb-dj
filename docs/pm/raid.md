@@ -158,4 +158,10 @@ owner: Claude
 - Options considered: go on to the iPhone thumb test; pause here
 - Why: the owner likes how it looks and what it does, and wants to move to other work. The songs stay out of the repo because of their size; `tools/fetch-demo.py` gets them.
 
+### D-10 Release the code under the MIT licence
+- Date: 2026-12-26
+- Decided by: kmuz-dev
+- Options considered: no licence; PolyForm Noncommercial; MIT; Apache 2.0; MPL 2.0; GPL 3.0; AGPL 3.0
+- Why: the owner wants anyone to be able to use the code, and even sell it. The demo songs and the typeface keep their own licences.
+
 ## Change requests

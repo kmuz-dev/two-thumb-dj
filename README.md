@@ -90,4 +90,8 @@ Time stretching is [Signalsmith Stretch](https://github.com/Signalsmith-Audio/si
 The typeface is Archivo (SIL Open Font License, in `app/archivo-OFL.txt`).
 Song splitting uses [Demucs](https://github.com/adefossez/demucs) and beat tracking uses [Beat This!](https://github.com/CPJKU/beat_this).
 
-This project has no licence of its own yet, so all rights are reserved for its own code.
+## Licence
+
+The project's own code is under the [MIT licence](LICENSE).
+Anyone may use, change, share or sell it, as long as they keep the copyright notice.
+This does not cover the demo songs or the typeface, which keep the licences listed above.

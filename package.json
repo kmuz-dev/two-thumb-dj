@@ -1,6 +1,7 @@
 {
   "name": "two-thumb-dj",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "start": "node tools/serve.js",
