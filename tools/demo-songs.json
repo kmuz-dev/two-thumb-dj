@@ -5,8 +5,10 @@
   "title": "Absolutely Gorgeous",
   "artist": "krackatoa",
   "genre": "Techno",
-  "licence": "Attribution-NonCommercial 3.0 International",
-  "source": "FMA dataset, track 67842"
+  "licence": "CC BY-NC 3.0",
+  "source": "FMA dataset, track 67842",
+  "licenceUrl": "https://creativecommons.org/licenses/by-nc/3.0/",
+  "page": "https://freemusicarchive.org/music/krackatoa/The_Universal_Fluff_Theory/Krackatoa-The_Universal_Fluff_Theory-14-Absolutely_Gorgeous"
  },
  {
   "id": "fma-124916",
@@ -14,8 +16,10 @@
   "title": "Zombie Disco",
   "artist": "Six Umbrellas",
   "genre": "Big Beat",
-  "licence": "Attribution-ShareAlike",
-  "source": "FMA dataset, track 124916"
+  "licence": "CC BY-SA 4.0",
+  "source": "FMA dataset, track 124916",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "page": "https://freemusicarchive.org/music/Six_Umbrellas/The_Psychadelic_And/6_Six_Umbrellas_-_Zombie_Disco"
  },
  {
   "id": "fma-141615",
@@ -23,8 +27,10 @@
   "title": "Sunrise (Ft. One Joe)",
   "artist": "DJ Kleva Kaslam",
   "genre": "Afro-Pop",
-  "licence": "Attribution-NonCommercial",
-  "source": "FMA dataset, track 141615"
+  "licence": "CC BY-NC 4.0",
+  "source": "FMA dataset, track 141615",
+  "licenceUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "page": "https://freemusicarchive.org/music/DJ_Kleva_Kaslam/Omukukutu_Funky_Tunes_Volume_1/Sunrise_Ft_One_Joe"
  },
  {
   "id": "fma-84473",
@@ -32,8 +38,10 @@
   "title": "Take Off Your Make Up",
   "artist": "Spiedkiks",
   "genre": "Funk",
-  "licence": "Attribution-ShareAlike 3.0 International",
-  "source": "FMA dataset, track 84473"
+  "licence": "CC BY-SA 3.0",
+  "source": "FMA dataset, track 84473",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://freemusicarchive.org/music/Spiedkiks/none_given_1696/04_-_Spiedkiks_-_Take_Off_Your_Make_Up_-_Take_Off_Your_Make_Up"
  },
  {
   "id": "fma-64461",
@@ -41,8 +49,10 @@
   "title": "Get My Fix (Morphamish Mix)",
   "artist": "Morphamish+ Tekkerz",
   "genre": "Techno",
-  "licence": "Attribution-Noncommercial-Share Alike 3.0 United States",
-  "source": "FMA dataset, track 64461"
+  "licence": "CC BY-NC-SA 3.0 US",
+  "source": "FMA dataset, track 64461",
+  "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/us/",
+  "page": "https://web.archive.org/web/20190103004345/http://freemusicarchive.org:80/music/Morphamish_Tekkerz/Get_My_Fix_EP/01_GetMyFix_MorphamishMix"
  },
  {
   "id": "fma-149185",
@@ -50,8 +60,10 @@
   "title": "Touch You",
   "artist": "Mike B. Fort",
   "genre": "Drum & Bass",
-  "licence": "Attribution",
-  "source": "FMA dataset, track 149185"
+  "licence": "CC BY 4.0",
+  "source": "FMA dataset, track 149185",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "page": "https://web.archive.org/web/20170605132954/http://freemusicarchive.org:80/music/Mike_BFort/Touch_You/Mike_B_Fort_-_Touch_You"
  },
  {
   "id": "fma-109925",
@@ -59,8 +71,10 @@
   "title": "Blacklisted",
   "artist": "JTPE",
   "genre": "Jungle",
-  "licence": "Attribution-NonCommercial-ShareAlike",
-  "source": "FMA dataset, track 109925"
+  "licence": "CC BY-NC-SA 4.0",
+  "source": "FMA dataset, track 109925",
+  "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "page": "https://web.archive.org/web/20181118074726/http://freemusicarchive.org/music/JTPE/Segment_II_EP/01_Blacklisted"
  },
  {
   "id": "fma-125655",
@@ -68,8 +82,10 @@
   "title": "Good Enough",
   "artist": "CuzOH",
   "genre": "Hip-Hop",
-  "licence": "Attribution",
-  "source": "FMA dataset, track 125655"
+  "licence": "CC BY 4.0",
+  "source": "FMA dataset, track 125655",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "page": ""
  },
  {
   "id": "fma-125656",
@@ -77,8 +93,10 @@
   "title": "Landing Gear",
   "artist": "CuzOH",
   "genre": "Hip-Hop",
-  "licence": "Attribution",
-  "source": "FMA dataset, track 125656"
+  "licence": "CC BY 4.0",
+  "source": "FMA dataset, track 125656",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "page": ""
  },
  {
   "id": "fma-84472",
@@ -86,8 +104,10 @@
   "title": "The Day Before",
   "artist": "Spiedkiks",
   "genre": "Funk",
-  "licence": "Attribution-ShareAlike 3.0 International",
-  "source": "FMA dataset, track 84472"
+  "licence": "CC BY-SA 3.0",
+  "source": "FMA dataset, track 84472",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://freemusicarchive.org/music/Spiedkiks/none_given_1696/03_-_Spiedkiks_-_The_Day_Before_-_Take_Off_Your_Make_Up"
  },
  {
   "id": "fma-73470",
@@ -95,8 +115,10 @@
   "title": "Lips",
   "artist": "Plurabelle",
   "genre": "Synth Pop",
-  "licence": "Attribution-NonCommercial-ShareAlike 3.0 International",
-  "source": "FMA dataset, track 73470"
+  "licence": "CC BY-NC-SA 3.0",
+  "source": "FMA dataset, track 73470",
+  "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+  "page": "https://freemusicarchive.org/music/Plurabelle/Money_Blood_and_Light/Lips"
  },
  {
   "id": "fma-27798",
@@ -104,8 +126,10 @@
   "title": "Inspire Me Forever (Secret Anomaly Jonez Mix)",
   "artist": "spinningmerkaba",
   "genre": "Chill-out",
-  "licence": "Attribution-NonCommercial 3.0 International",
-  "source": "FMA dataset, track 27798"
+  "licence": "CC BY-NC 3.0",
+  "source": "FMA dataset, track 27798",
+  "licenceUrl": "https://creativecommons.org/licenses/by-nc/3.0/",
+  "page": "https://freemusicarchive.org/music/spinningmerkaba/Secret_Mixter_Selections_March_2010/jlbrock44_-_Inspire_Me_Forever_Secret_Anomaly_Jonez_Mix"
  },
  {
   "id": "fma-64334",
@@ -113,8 +137,10 @@
   "title": "Everybody Dance (All Night Luv Garage Edit) feat. Alexia Dee's",
   "artist": "Pierlo",
   "genre": "House",
-  "licence": "Creative Commons Attribution",
-  "source": "FMA dataset, track 64334"
+  "licence": "CC BY 3.0",
+  "source": "FMA dataset, track 64334",
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "page": ""
  },
  {
   "id": "fma-71843",
@@ -122,8 +148,10 @@
   "title": "Mingi Bayaki",
   "artist": "Jose Konda",
   "genre": "Afrobeat",
-  "licence": "Attribution-Noncommercial-Share Alike 2.0 UK: England",
-  "source": "FMA dataset, track 71843"
+  "licence": "CC BY-NC-SA 2.0 UK",
+  "source": "FMA dataset, track 71843",
+  "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/2.0/uk/",
+  "page": "https://freemusicarchive.org/music/Jose_Konda/Bolingo_Na_nzambe/Mingi_Bayaki"
  },
  {
   "id": "fma-236",
@@ -131,8 +159,10 @@
   "title": "Push Am (Left, Right)",
   "artist": "Banana Clipz",
   "genre": "African Electronic",
-  "licence": "Attribution-Noncommercial-Share Alike 3.0 United States",
-  "source": "FMA dataset, track 236"
+  "licence": "CC BY-NC-SA 3.0 US",
+  "source": "FMA dataset, track 236",
+  "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/us/",
+  "page": "https://freemusicarchive.org/music/Banana_Clipz/Banana_Clipz_1451/Push_Am_Left_Right"
  },
  {
   "id": "fma-116249",
@@ -140,8 +170,10 @@
   "title": "Pull Oscillator",
   "artist": "Joxaren",
   "genre": "Dancehall",
-  "licence": "Attribution-Noncommercial-Share Alike 3.0 United States",
-  "source": "FMA dataset, track 116249"
+  "licence": "CC BY-NC-SA 3.0 US",
+  "source": "FMA dataset, track 116249",
+  "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/us/",
+  "page": "https://freemusicarchive.org/music/Joxaren/Skweee_Inna_Dancehall/Joxaren_-_Skweee_Inna_Dancehall_-_01_Pull_Oscillator"
  },
  {
   "id": "fma-132946",
@@ -149,8 +181,10 @@
   "title": "No Talking On The Dancefloor",
   "artist": "Podington Bear",
   "genre": "Disco",
-  "licence": "Attribution-NonCommercial 3.0 International",
-  "source": "FMA dataset, track 132946"
+  "licence": "CC BY-NC 3.0",
+  "source": "FMA dataset, track 132946",
+  "licenceUrl": "https://creativecommons.org/licenses/by-nc/3.0/",
+  "page": "https://freemusicarchive.org/music/Podington_Bear/Dance_1228/No_Talking_On_The_Dancefloor"
  },
  {
   "id": "fma-132947",
@@ -158,8 +192,10 @@
   "title": "Streetbeat Heat",
   "artist": "Podington Bear",
   "genre": "Disco",
-  "licence": "Attribution-NonCommercial 3.0 International",
-  "source": "FMA dataset, track 132947"
+  "licence": "CC BY-NC 3.0",
+  "source": "FMA dataset, track 132947",
+  "licenceUrl": "https://creativecommons.org/licenses/by-nc/3.0/",
+  "page": "https://freemusicarchive.org/music/Podington_Bear/Dance_1228/Streetbeat_Heat"
  },
  {
   "id": "fma-61478",
@@ -167,8 +203,10 @@
   "title": "El Juego",
   "artist": "Javomarin",
   "genre": "Latin",
-  "licence": "Attribution",
-  "source": "FMA dataset, track 61478"
+  "licence": "CC BY 4.0",
+  "source": "FMA dataset, track 61478",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "page": ""
  },
  {
   "id": "fma-142576",
@@ -176,8 +214,10 @@
   "title": "Borracha",
   "artist": "La Flor del Otro",
   "genre": "Cumbia",
-  "licence": "Attribution-Noncommercial-Share Alike 3.0 United States",
-  "source": "FMA dataset, track 142576"
+  "licence": "CC BY-NC-SA 3.0 US",
+  "source": "FMA dataset, track 142576",
+  "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/us/",
+  "page": "https://freemusicarchive.org/music/La_Flor_del_Otro/Utopa/La_Flor_del_Otro_-_Utopa_-_03_Borracha"
  },
  {
   "id": "fma-110266",
@@ -185,8 +225,10 @@
   "title": "Hasta Abajo Remix (J. Glaze and Mike Cash Remix)",
   "artist": "Kellee Maize & J. Glaze & Mike Cash",
   "genre": "Hip-Hop",
-  "licence": "Attribution",
-  "source": "FMA dataset, track 110266"
+  "licence": "CC BY 4.0",
+  "source": "FMA dataset, track 110266",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "page": "https://freemusicarchive.org/music/Kellee_Maize__J_Glaze__Mike_Cash/The_Remixes/Hasta_Abajo_Remix_J_Glaze_and_Mike_Cash_Remix"
  },
  {
   "id": "fma-72072",
@@ -194,8 +236,10 @@
   "title": "Watch Your Dubstep Version 2",
   "artist": "Decktonic",
   "genre": "Dubstep",
-  "licence": "Attribution",
-  "source": "FMA dataset, track 72072"
+  "licence": "CC BY 4.0",
+  "source": "FMA dataset, track 72072",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "page": "https://freemusicarchive.org/music/Decktonic/Stars/Decktonic_-_Stars_-_06_Watch_Your_Dubstep_Version_2"
  },
  {
   "id": "fma-39605",
@@ -203,8 +247,10 @@
   "title": "Disco High",
   "artist": "UltraCat",
   "genre": "House",
-  "licence": "Creative Commons Attribution",
-  "source": "FMA dataset, track 39605"
+  "licence": "CC BY 3.0",
+  "source": "FMA dataset, track 39605",
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "page": "https://freemusicarchive.org/music/UltraCat/Disco_High/ultracat_-_01_-_disco_high"
  },
  {
   "id": "fma-82830",
@@ -212,7 +258,9 @@
   "title": "money",
   "artist": "Jahzzar",
   "genre": "Soul",
-  "licence": "Attribution-ShareAlike 3.0 International",
-  "source": "FMA dataset, track 82830"
+  "licence": "CC BY-SA 3.0",
+  "source": "FMA dataset, track 82830",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://freemusicarchive.org/music/Jahzzar/Sketches/money_1311"
  }
 ]

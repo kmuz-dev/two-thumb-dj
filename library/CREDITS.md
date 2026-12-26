@@ -2,27 +2,27 @@
 
 Each song is used under the licence shown. Stems and analysis were made from the original by this project.
 
-- "Blacklisted" by JTPE (Jungle). Licence: Attribution-NonCommercial-ShareAlike. Source: FMA dataset, track 109925
-- "Hasta Abajo Remix (J. Glaze and Mike Cash Remix)" by Kellee Maize & J. Glaze & Mike Cash (Hip-Hop). Licence: Attribution. Source: FMA dataset, track 110266
-- "Pull Oscillator" by Joxaren (Dancehall). Licence: Attribution-Noncommercial-Share Alike 3.0 United States. Source: FMA dataset, track 116249
-- "Zombie Disco" by Six Umbrellas (Big Beat). Licence: Attribution-ShareAlike. Source: FMA dataset, track 124916
-- "Good Enough" by CuzOH (Hip-Hop). Licence: Attribution. Source: FMA dataset, track 125655
-- "Landing Gear" by CuzOH (Hip-Hop). Licence: Attribution. Source: FMA dataset, track 125656
-- "No Talking On The Dancefloor" by Podington Bear (Disco). Licence: Attribution-NonCommercial 3.0 International. Source: FMA dataset, track 132946
-- "Streetbeat Heat" by Podington Bear (Disco). Licence: Attribution-NonCommercial 3.0 International. Source: FMA dataset, track 132947
-- "Sunrise (Ft. One Joe)" by DJ Kleva Kaslam (Afro-Pop). Licence: Attribution-NonCommercial. Source: FMA dataset, track 141615
-- "Borracha" by La Flor del Otro (Cumbia). Licence: Attribution-Noncommercial-Share Alike 3.0 United States. Source: FMA dataset, track 142576
-- "Touch You" by Mike B. Fort (Drum & Bass). Licence: Attribution. Source: FMA dataset, track 149185
-- "Push Am (Left, Right)" by Banana Clipz (African Electronic). Licence: Attribution-Noncommercial-Share Alike 3.0 United States. Source: FMA dataset, track 236
-- "Inspire Me Forever (Secret Anomaly Jonez Mix)" by spinningmerkaba (Chill-out). Licence: Attribution-NonCommercial 3.0 International. Source: FMA dataset, track 27798
-- "Disco High" by UltraCat (House). Licence: Creative Commons Attribution. Source: FMA dataset, track 39605
-- "El Juego" by Javomarin (Latin). Licence: Attribution. Source: FMA dataset, track 61478
-- "Everybody Dance (All Night Luv Garage Edit) feat. Alexia Dee's" by Pierlo (House). Licence: Creative Commons Attribution. Source: FMA dataset, track 64334
-- "Get My Fix (Morphamish Mix)" by Morphamish+ Tekkerz (Techno). Licence: Attribution-Noncommercial-Share Alike 3.0 United States. Source: FMA dataset, track 64461
-- "Absolutely Gorgeous" by krackatoa (Techno). Licence: Attribution-NonCommercial 3.0 International. Source: FMA dataset, track 67842
-- "Mingi Bayaki" by Jose Konda (Afrobeat). Licence: Attribution-Noncommercial-Share Alike 2.0 UK: England . Source: FMA dataset, track 71843
-- "Watch Your Dubstep Version 2" by Decktonic (Dubstep). Licence: Attribution. Source: FMA dataset, track 72072
-- "Lips" by Plurabelle (Synth Pop). Licence: Attribution-NonCommercial-ShareAlike 3.0 International. Source: FMA dataset, track 73470
-- "money" by Jahzzar (Soul). Licence: Attribution-ShareAlike 3.0 International. Source: FMA dataset, track 82830
-- "The Day Before" by Spiedkiks (Funk). Licence: Attribution-ShareAlike 3.0 International. Source: FMA dataset, track 84472
-- "Take Off Your Make Up" by Spiedkiks (Funk). Licence: Attribution-ShareAlike 3.0 International. Source: FMA dataset, track 84473
+- [Blacklisted](https://web.archive.org/web/20181118074726/http://freemusicarchive.org/music/JTPE/Segment_II_EP/01_Blacklisted) by JTPE (Jungle). Licence: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Source: FMA dataset, track 109925.
+- [Hasta Abajo Remix (J. Glaze and Mike Cash Remix)](https://freemusicarchive.org/music/Kellee_Maize__J_Glaze__Mike_Cash/The_Remixes/Hasta_Abajo_Remix_J_Glaze_and_Mike_Cash_Remix) by Kellee Maize & J. Glaze & Mike Cash (Hip-Hop). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source: FMA dataset, track 110266.
+- [Pull Oscillator](https://freemusicarchive.org/music/Joxaren/Skweee_Inna_Dancehall/Joxaren_-_Skweee_Inna_Dancehall_-_01_Pull_Oscillator) by Joxaren (Dancehall). Licence: [CC BY-NC-SA 3.0 US](https://creativecommons.org/licenses/by-nc-sa/3.0/us/). Source: FMA dataset, track 116249.
+- [Zombie Disco](https://freemusicarchive.org/music/Six_Umbrellas/The_Psychadelic_And/6_Six_Umbrellas_-_Zombie_Disco) by Six Umbrellas (Big Beat). Licence: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Source: FMA dataset, track 124916.
+- Good Enough by CuzOH (Hip-Hop). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source: FMA dataset, track 125655.
+- Landing Gear by CuzOH (Hip-Hop). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source: FMA dataset, track 125656.
+- [No Talking On The Dancefloor](https://freemusicarchive.org/music/Podington_Bear/Dance_1228/No_Talking_On_The_Dancefloor) by Podington Bear (Disco). Licence: [CC BY-NC 3.0](https://creativecommons.org/licenses/by-nc/3.0/). Source: FMA dataset, track 132946.
+- [Streetbeat Heat](https://freemusicarchive.org/music/Podington_Bear/Dance_1228/Streetbeat_Heat) by Podington Bear (Disco). Licence: [CC BY-NC 3.0](https://creativecommons.org/licenses/by-nc/3.0/). Source: FMA dataset, track 132947.
+- [Sunrise (Ft. One Joe)](https://freemusicarchive.org/music/DJ_Kleva_Kaslam/Omukukutu_Funky_Tunes_Volume_1/Sunrise_Ft_One_Joe) by DJ Kleva Kaslam (Afro-Pop). Licence: [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Source: FMA dataset, track 141615.
+- [Borracha](https://freemusicarchive.org/music/La_Flor_del_Otro/Utopa/La_Flor_del_Otro_-_Utopa_-_03_Borracha) by La Flor del Otro (Cumbia). Licence: [CC BY-NC-SA 3.0 US](https://creativecommons.org/licenses/by-nc-sa/3.0/us/). Source: FMA dataset, track 142576.
+- [Touch You](https://web.archive.org/web/20170605132954/http://freemusicarchive.org:80/music/Mike_BFort/Touch_You/Mike_B_Fort_-_Touch_You) by Mike B. Fort (Drum & Bass). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source: FMA dataset, track 149185.
+- [Push Am (Left, Right)](https://freemusicarchive.org/music/Banana_Clipz/Banana_Clipz_1451/Push_Am_Left_Right) by Banana Clipz (African Electronic). Licence: [CC BY-NC-SA 3.0 US](https://creativecommons.org/licenses/by-nc-sa/3.0/us/). Source: FMA dataset, track 236.
+- [Inspire Me Forever (Secret Anomaly Jonez Mix)](https://freemusicarchive.org/music/spinningmerkaba/Secret_Mixter_Selections_March_2010/jlbrock44_-_Inspire_Me_Forever_Secret_Anomaly_Jonez_Mix) by spinningmerkaba (Chill-out). Licence: [CC BY-NC 3.0](https://creativecommons.org/licenses/by-nc/3.0/). Source: FMA dataset, track 27798.
+- [Disco High](https://freemusicarchive.org/music/UltraCat/Disco_High/ultracat_-_01_-_disco_high) by UltraCat (House). Licence: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Source: FMA dataset, track 39605.
+- El Juego by Javomarin (Latin). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source: FMA dataset, track 61478.
+- Everybody Dance (All Night Luv Garage Edit) feat. Alexia Dee's by Pierlo (House). Licence: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Source: FMA dataset, track 64334.
+- [Get My Fix (Morphamish Mix)](https://web.archive.org/web/20190103004345/http://freemusicarchive.org:80/music/Morphamish_Tekkerz/Get_My_Fix_EP/01_GetMyFix_MorphamishMix) by Morphamish+ Tekkerz (Techno). Licence: [CC BY-NC-SA 3.0 US](https://creativecommons.org/licenses/by-nc-sa/3.0/us/). Source: FMA dataset, track 64461.
+- [Absolutely Gorgeous](https://freemusicarchive.org/music/krackatoa/The_Universal_Fluff_Theory/Krackatoa-The_Universal_Fluff_Theory-14-Absolutely_Gorgeous) by krackatoa (Techno). Licence: [CC BY-NC 3.0](https://creativecommons.org/licenses/by-nc/3.0/). Source: FMA dataset, track 67842.
+- [Mingi Bayaki](https://freemusicarchive.org/music/Jose_Konda/Bolingo_Na_nzambe/Mingi_Bayaki) by Jose Konda (Afrobeat). Licence: [CC BY-NC-SA 2.0 UK](https://creativecommons.org/licenses/by-nc-sa/2.0/uk/). Source: FMA dataset, track 71843.
+- [Watch Your Dubstep Version 2](https://freemusicarchive.org/music/Decktonic/Stars/Decktonic_-_Stars_-_06_Watch_Your_Dubstep_Version_2) by Decktonic (Dubstep). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source: FMA dataset, track 72072.
+- [Lips](https://freemusicarchive.org/music/Plurabelle/Money_Blood_and_Light/Lips) by Plurabelle (Synth Pop). Licence: [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/). Source: FMA dataset, track 73470.
+- [money](https://freemusicarchive.org/music/Jahzzar/Sketches/money_1311) by Jahzzar (Soul). Licence: [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Source: FMA dataset, track 82830.
+- [The Day Before](https://freemusicarchive.org/music/Spiedkiks/none_given_1696/03_-_Spiedkiks_-_The_Day_Before_-_Take_Off_Your_Make_Up) by Spiedkiks (Funk). Licence: [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Source: FMA dataset, track 84472.
+- [Take Off Your Make Up](https://freemusicarchive.org/music/Spiedkiks/none_given_1696/04_-_Spiedkiks_-_Take_Off_Your_Make_Up_-_Take_Off_Your_Make_Up) by Spiedkiks (Funk). Licence: [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Source: FMA dataset, track 84473.

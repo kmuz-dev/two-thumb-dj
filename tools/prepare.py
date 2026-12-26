@@ -244,6 +244,7 @@ def prepare(path, meta, models):
     song = dict(
         id=sid, title=meta.get("title") or path.stem, artist=meta.get("artist", ""), genre=meta.get("genre", ""),
         licence=meta.get("licence", ""), source=meta.get("source", ""),
+        licenceUrl=meta.get("licenceUrl", ""), page=meta.get("page", ""),
         duration=round(duration, 3), length=audio.shape[1], sr=SR,
         bpm=round(grid["bpm"], 4), first=round(first, 5), grid=round(grid["score"], 3), bars=round(bar_agree, 2),
         gridShiftMs=round(shift * 1000, 1), appleBpm=round(float(mu["rhythm"]["beatsPerMinute"]), 2),
@@ -282,7 +283,11 @@ def rebuild_index():
     keep = lambda s: {k: v for k, v in s.items() if k not in ("wave", "_energy", "stemScale")}
     (LIB / "index.json").write_text(json.dumps([keep(s) for s in songs], ensure_ascii=False))
     lines = ["# Demo song credits", "", "Each song is used under the licence shown. Stems and analysis were made from the original by this project.", ""]
-    lines += [f"- \"{s['title']}\" by {s['artist'] or 'unknown'} ({s['genre'] or 'no genre'}). Licence: {s['licence'] or 'your own file'}. Source: {s['source'] or 'local file'}" for s in songs]
+    link = lambda text, url: f"[{text}]({url})" if url else text
+    for s in songs:
+        title = link(s["title"].replace("[", "(").replace("]", ")"), s.get("page"))
+        licence = link(s["licence"] or "your own file", s.get("licenceUrl"))
+        lines.append(f"- {title} by {s['artist'] or 'unknown'} ({s['genre'] or 'no genre'}). Licence: {licence}. Source: {s['source'] or 'local file'}.")
     (LIB / "CREDITS.md").write_text("\n".join(lines) + "\n")
     return songs
 

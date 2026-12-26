@@ -49,6 +49,8 @@ To add your own song, run `.venv/bin/python tools/prepare.py "song.mp3"` and rel
 ## Tests
 
 `npm test` runs the engine without a browser and checks the sound it makes.
+It also checks the beat grid code in Python, so do the setup in the first block of [Run it](#run-it) first.
+To run only the engine and app tests, which need nothing but Node, use `node --test test/*.test.js`.
 With the demo songs in place, two more commands measure a real mix in every genre:
 
 ```bash
@@ -80,7 +82,7 @@ The drum and bass mix had too few clear moments to judge.
 
 ## Credits
 
-The demo songs belong to their artists. Titles, licences and sources are in [library/CREDITS.md](library/CREDITS.md).
+The demo songs belong to their artists. Song pages, exact licences and sources are in [library/CREDITS.md](library/CREDITS.md).
 Many of them do not allow commercial use.
 They come from the [FMA dataset](https://github.com/mdeff/fma).
 
