@@ -1,0 +1,11 @@
+.venv/
+node_modules/
+downloads/
+library/*
+!library/CREDITS.md
+tools/apple-mu
+__pycache__/
+.DS_Store
+.claude/
+.env*
+*.wav
